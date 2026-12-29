@@ -3,7 +3,7 @@
 A minimal project that uses Caddy to return a randomly selected quote as plain text. Each response has the format:
 
 ```text
-quote - author
+quote (author)
 ```
 
 The quote data is stored in `quotes.json`. The file was taken from [JamesFT/Database-Quotes-JSON](https://github.com/JamesFT/Database-Quotes-JSON), a collection of more than 5,000 quotes.
