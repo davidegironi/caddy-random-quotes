@@ -20,8 +20,8 @@ Add a site block like this to your Caddyfile. Replace `/path/to/quotes` with the
 ```caddyfile
 http://quotes.example.com, https://quotes.example.com {
 	root * /path/to/quotes
-    header Content-Type "text/plain; charset=utf-8"
-    header Cache-Control "no-store"
+	header Content-Type "text/plain; charset=utf-8"
+	header Cache-Control "no-store"
 	route {
 		templates
 		respond `{{- $quotes := include "quotes.json" | fromJson -}}{{- $quote := index $quotes (randInt 0 (len $quotes)) -}}{{ $quote.quote }}{{- if $quote.author }} ({{ $quote.author }}){{ end }}`
